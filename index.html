@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cybersecurity Portfolio — Aspiring Application Security &amp; Cloud Security Engineer" />
+  <title>Jason Dong | Cybersecurity Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cyber-grid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#home" class="nav-logo">
+        <span class="mono-prefix">&gt;_</span> jmdong<span class="neon-cyan">.sec</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero / Homepage Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <p class="hero-eyebrow"><span class="status-dot"></span> SYSTEM.ONLINE // APPLICATION &amp; CLOUD SECURITY</p>
+          <h1 class="hero-title">
+            Jason <span class="neon-cyan">Dong</span>
+          </h1>
+          <p class="hero-summary">
+            I am an aspiring cybersecurity professional with a strong foundation in building,
+            hardening, and deploying full-stack web applications and self-hosted infrastructure.
+            Through hands-on projects like <span class="highlight">PurplePi</span> and
+            <span class="highlight">PiShield</span>, I have developed practical strengths in
+            secure-by-design architecture, server-side validation, authentication and access
+            control, secrets isolation, and VPS/container hardening.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="https://www.linkedin.com/in/jmdong" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+            <a href="https://github.com/dongkeykong" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+          </div>
+        </div>
+
+        <div class="hero-avatar-wrap">
+          <div class="avatar-frame">
+            <!-- Uses your GitHub profile picture -->
+            <img
+              src="https://github.com/dongkeykong.png"
+              alt="Jason Dong GitHub Profile Picture"
+              class="avatar-img"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="avatar-fallback" style="display:none;">JD</div>
+          </div>
+          <span class="avatar-caption">github.com/dongkeykong</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="mono-prefix">01 //</span> About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              My approach to security is grounded in three core values:
+              <strong>practical, big-picture defense built for real-world situations</strong>,
+              <strong>least-privilege access and data privacy</strong>, and
+              <strong>accountability</strong>; ensuring that every system I touch is resilient,
+              auditable, and built to protect users by default.
+            </p>
+            <p>
+              My goal is to grow into a dedicated <strong>Application Security / Cloud Security Engineer</strong>
+              role where I can bridge development and defense while auditing real-world systems,
+              automating security checks, and helping teams ship fast without compromising trust
+              or compliance.
+            </p>
+          </div>
+
+          <div class="skills-card">
+            <h3>Core Security Capabilities</h3>
+            <ul class="skills-list">
+              <li>Secure-by-Design Architecture</li>
+              <li>Server-Side Validation &amp; AuthN/AuthZ</li>
+              <li>Secrets Isolation &amp; Data Privacy</li>
+              <li>VPS &amp; Container Hardening</li>
+              <li>Security Automation &amp; Auditing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (4 Required Placeholders) -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title"><span class="mono-prefix">02 //</span> Projects</h2>
+        <p class="section-subtitle">
+          Hands-on cybersecurity investigations, journals, and lab write-ups.
+        </p>
+
+        <div class="projects-grid">
+          <!-- Project 1: TryHackMe Journal -->
+          <article class="project-card" id="tryhackme-journal">
+            <div class="project-header">
+              <h3>TryHackMe Journal</h3>
+              <span class="badge-coming-soon">Coming Soon</span>
+            </div>
+            <p class="project-desc">
+              A structured log of hands-on TryHackMe rooms, walkthroughs, key commands,
+              and defensive/offensive takeaways.
+            </p>
+            <div class="project-footer">
+              <span class="project-tag">LABS // WALKTHROUGHS</span>
+            </div>
+          </article>
+
+          <!-- Project 2: Incident Handler's Journal -->
+          <article class="project-card" id="incident-handlers-journal">
+            <div class="project-header">
+              <h3>Incident Handler's Journal</h3>
+              <span class="badge-coming-soon">Coming Soon</span>
+            </div>
+            <p class="project-desc">
+              Simulated incident response documentation covering detection, containment,
+              eradication, recovery, and lessons learned.
+            </p>
+            <div class="project-footer">
+              <span class="project-tag">SOC // INCIDENT RESPONSE</span>
+            </div>
+          </article>
+
+          <!-- Project 3: Vulnerable System Analysis -->
+          <article class="project-card" id="vulnerable-system-analysis">
+            <div class="project-header">
+              <h3>Vulnerable System Analysis</h3>
+              <span class="badge-coming-soon">Coming Soon</span>
+            </div>
+            <p class="project-desc">
+              Assessment of misconfigurations, exposed services, and remediation
+              recommendations for a target system.
+            </p>
+            <div class="project-footer">
+              <span class="project-tag">APPSEC // VULNERABILITY ASSESSMENT</span>
+            </div>
+          </article>
+
+          <!-- Project 4: SQL Query -->
+          <article class="project-card" id="sql-query">
+            <div class="project-header">
+              <h3>SQL Query</h3>
+              <span class="badge-coming-soon">Coming Soon</span>
+            </div>
+            <p class="project-desc">
+              Applying SQL queries to filter security logs, investigate anomalies,
+              and extract actionable insights from datasets.
+            </p>
+            <div class="project-footer">
+              <span class="project-tag">DATA // LOG ANALYSIS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-box">
+        <h2 class="section-title"><span class="mono-prefix">03 //</span> Connect</h2>
+        <p>
+          Open to Application Security, Cloud Security, and Cybersecurity opportunities.
+        </p>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/jmdong" target="_blank" rel="noopener noreferrer" class="btn btn-primary">LinkedIn Profile</a>
+          <a href="https://github.com/dongkeykong" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub Profile</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Jason Dong // Built for GitHub Pages</p>
+    </div>
+  </footer>
+</body>
+</html>
